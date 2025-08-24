@@ -1,0 +1,10 @@
+{
+  "realm": "master",
+  "auth-server-url": "http://localhost:8080/",
+  "ssl-required": "external",
+  "resource": "test",
+  "credentials": {
+    "secret": "DF9JKo9OTB5qbhVcOCJD8dkCinLC1ptK"
+  },
+  "confidential-port": 0
+}
